@@ -1,10 +1,9 @@
 node_modules/
 target/
-.env
-.vscode/
 frontend/node_modules/
 backend/target/
 frontend/dist/
 frontend/coverage/
 *.class
 *.log
+config.bat
